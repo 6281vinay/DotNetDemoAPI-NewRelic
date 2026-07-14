@@ -1,0 +1,6 @@
+@DotNetDemoAPI_HostAddress = http://localhost:5208
+
+GET {{DotNetDemoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

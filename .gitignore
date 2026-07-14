@@ -1,0 +1,20 @@
+# Build folders
+bin/
+obj/
+
+# Environment variables
+.env
+
+# Visual Studio
+.vs/
+.vscode/
+
+# User files
+*.user
+*.suo
+*.cache
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
